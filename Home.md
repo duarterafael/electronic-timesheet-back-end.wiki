@@ -14,4 +14,7 @@
 3.  The [folder](https://github.com/duarterafael/electronic-timesheet-back-end/tree/master/Documentation/Postman) contains a [Postman](https://www.getpostman.com) file to test the project APIs.
 
 ***
+## 3. Database table diagram
+1. The [table diagram](https://github.com/duarterafael/electronic-timesheet-back-end/blob/master/Documentation/Database/MER.png) contains two tables. The relationship between these tables is 0:N, so an employee can none or several stored schedules.
+
 
