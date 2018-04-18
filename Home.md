@@ -11,8 +11,7 @@
 ## 2. Documentation
 1. With the application running it is possible to access (login: admin / sw: 123) the [swagger](http://localhost:8080/swagger-ui.html#/), which contains information from the project's APIs. 
 2. The [folder](https://github.com/duarterafael/electronic-timesheet-back-end/tree/master/Documentation/JavaDoc) contains the project javadoc.
-3.  
-The [folder](https://github.com/duarterafael/electronic-timesheet-back-end/tree/master/Documentation/Postman) contains a [Postman](https://www.getpostman.com) file to test the project APIs.
+3.  The [folder](https://github.com/duarterafael/electronic-timesheet-back-end/tree/master/Documentation/Postman) contains a [Postman](https://www.getpostman.com) file to test the project APIs.
 
 ***
 
